@@ -45,11 +45,11 @@ plugin.zip
 
 ```bash
 $ cd /tmp
-$ git clone https://github.com/kintone/plugin-examples
-$ cd plugin-examples
+$ git clone https://github.com/kintone-samples/plugin-samples
+$ cd plugin-samples
 $ npm install -g @kintone/plugin-packer
-$ kintone-plugin-packer examples/colorcell
-Succeeded: /tmp/plugin-examples/examples/plugin.zip
+$ kintone-plugin-packer examples/autonum
+Succeeded: /tmp/plugin-samples/examples/plugin.zip
 $ ls examples/*.ppk
 examples/dhcpcmonencgafiddfaofdfednmjnbem.ppk
 ```
